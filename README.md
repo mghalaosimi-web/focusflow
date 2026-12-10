@@ -6,8 +6,6 @@
 
 # FocusFlow
 
-<badge> </badge>
-
 > **Repository status: CANCELLED IDEA — NOT IMPLEMENTED.**  
 > **حالة المستودع: فكرة ملغاة — لم تدخل مرحلة التنفيذ.**
 
