@@ -83,13 +83,29 @@ No repository-level license was confirmed during this review. Do not assume reus
 
 ---
 
-## Project & Professional Links
+---
 
-- [M.GH.AL GitHub](https://github.com/mghalaosimi-web)
-- [Official Portfolio](https://mghalaosimi-web.vercel.app)
-- [LinkedIn](https://www.linkedin.com/in/mohammed-alaosimi-038155443/)
-- [ORCID](https://orcid.org/0009-0000-6007-3170)
-- [Credly](https://www.credly.com/users/mohammed-ghaleb-al-aosimi)
+## M.GH.AL Technology Ecosystem | منظومة M.GH.AL التقنية
 
-<p align="center"><strong>Part of the M.GH.AL Ecosystem — Historical repository record only.</strong></p>
-<p align="center">جزء من منظومة M.GH.AL — سجل تاريخي لفكرة مغلقة فقط.</p>
+**Part of the M.GH.AL Technology Ecosystem**  
+**Developed and maintained by Mohammed Ghaleb Alaosimi (M.GH.AL).**
+
+Historical repository record — not an active or implemented product.
+
+> **Repository classification:** CANCELLED IDEA — NOT IMPLEMENTED. This is retained solely as a historical record; it is not an active product, implemented application, or current roadmap commitment. Its presence in the M.GH.AL ecosystem index does not change that status.
+
+### Official Developer & Contact Links | الروابط الرسمية للمطور
+
+- **Official Portfolio:** https://mghalaosimi-web.vercel.app
+- **GitHub:** https://github.com/mghalaosimi-web
+- **LinkedIn:** https://www.linkedin.com/in/mohammed-alaosimi-038155443/
+- **ORCID:** https://orcid.org/0009-0000-6007-3170
+- **Credly:** https://www.credly.com/users/mohammed-ghaleb-al-aosimi
+- **Instagram:** https://www.instagram.com/q_v94/
+- **TikTok:** https://www.tiktok.com/@m.gh.al.2006
+
+---
+
+<p align="center"><strong>Part of the M.GH.AL Technology Ecosystem</strong></p>
+<p align="center">Developed and maintained by <strong>Mohammed Ghaleb Alaosimi</strong>.</p>
+<p align="center">جزء من منظومة M.GH.AL التقنية — تطوير وصيانة محمد غالب العصيمي.</p>
