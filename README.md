@@ -1,111 +1,97 @@
+<p align="center">
+  <img src="https://img.shields.io/badge/status-CANCELLED%20IDEA%20%E2%80%94%20NOT%20IMPLEMENTED-8B1E1E?style=for-the-badge" alt="Cancelled idea — not implemented"/>
+</p>
+
+[العربية](#العربية) · [English](#english)
+
 # FocusFlow
 
-**A planned Flutter productivity application for focused work, task organization, and habit tracking.**
+<badge> </badge>
 
-> **Repository status: Placeholder / planning stage.** This repository currently contains documentation only. It does not yet contain a runnable Flutter application.
-
-[English](#english) · [العربية](#العربية)
+> **Repository status: CANCELLED IDEA — NOT IMPLEMENTED.**  
+> **حالة المستودع: فكرة ملغاة — لم تدخل مرحلة التنفيذ.**
 
 ---
 
 ## English
 
-### Overview
+### Project closure notice
 
-FocusFlow is a planned mobile-first productivity application intended to bring daily planning, focused work sessions, habit tracking, and progress reflection into one coherent experience.
+FocusFlow was an early product idea for a productivity and focus-management application. The owner has decided to close the idea. It is no longer an active project, planned product, or item in the M.GH.AL product roadmap.
 
-The points below describe the intended product direction. They are **not claims of implemented functionality**.
+### Verified repository contents
 
-### Planned product scope
+At the time of review, the default branch contains this README only. The repository does not contain:
+- An application source tree.
+- A Flutter/Dart project manifest.
+- A dependency lockfile for an application.
+- An implemented feature or runnable product.
+- An automated application test suite.
+- A release artifact or verified deployment.
 
-- Organize tasks and daily plans.
-- Run structured focus sessions (Pomodoro-style).
-- Track habits and consistency over time.
-- Review progress through summaries and productivity insights.
-- Provide a clear, accessible mobile-first user experience.
+Therefore, **no implemented application or completed functionality is claimed**.
 
-### Technology direction
+### Historical concept
 
-- **Flutter / Dart** is the intended application framework.
-- Persistence, synchronization, authentication, and analytics technologies have not yet been selected or verified.
-- Final dependencies and supported SDK versions must be documented from the actual project manifests after implementation begins.
+The earlier idea concerned personal productivity and focused work. This description is retained only as historical context. It is not an active feature specification or a commitment to future implementation.
 
-### Current repository contents
+### Closure policy
 
-At the time this README was reviewed, the default branch contained this README only. There was no Flutter source tree, dependency manifest, automated test suite, release artifact, or verified deployment.
+- Do not start or continue implementation under this repository.
+- Do not present FocusFlow as a shipped application, product, or portfolio project.
+- Do not invent screenshots, features, tests, versions, performance claims, or deployment records.
+- The repository is intentionally retained for historical traceability.
+- This closure does not delete the repository, archive it, change permissions, or remove branches.
 
-### Development status
+### License
 
-There is currently no application to install or run. The next engineering steps are:
-
-1. Create the Flutter application structure.
-2. Define the initial product requirements and data model.
-3. Select and document local persistence and backup behavior.
-4. Implement a small end-to-end feature.
-5. Add automated tests and CI checks before expanding scope.
-
-### Contributing
-
-Contributions should begin with an issue or an agreed product requirement. Do not introduce dependencies, external services, analytics, or collection of personal data without documenting their purpose and privacy implications.
-
-### Project integrity
-
-- Keep planned features clearly distinguished from completed features.
-- Do not publish version, test-count, performance, security, or deployment claims unless they are reproducibly verified.
-- Do not commit credentials, tokens, private keys, or real user data.
-- Document data export, deletion, and backup behavior before using the application with real user data.
+No repository-level license was confirmed during this review. Do not assume reuse or redistribution rights without a valid license or explicit permission from the rights holder.
 
 ---
 
 ## العربية
 
-### نبذة عن المشروع
+### إشعار إغلاق الفكرة
 
-**FocusFlow** تطبيق إنتاجية مخطط له، يهدف إلى جمع تنظيم المهام والخطط اليومية، وجلسات التركيز، وتتبع العادات، ومراجعة التقدم في تجربة واحدة موجهة للأجهزة المحمولة.
+كان **FocusFlow** فكرة أولية لتطبيق إنتاجية وإدارة التركيز. قرر صاحب الفكرة إغلاقها، ولم تعد ضمن المشاريع النشطة أو المنتجات المخطط لها أو خارطة منتجات منظومة M.GH.AL.
 
-المزايا المذكورة في هذا الملف تمثل **التوجه المستقبلي للمنتج، ولا تعني أنها نُفذت بالفعل**.
+### المحتوى الفعلي للمستودع
 
-### النطاق المقترح
+عند المراجعة، كان الفرع الافتراضي يحتوي على ملف README فقط. ولا يحتوي المستودع على:
+- مجلد شيفرة تطبيق.
+- ملف مشروع Flutter أو Dart.
+- ملف اعتماديات أو قفل اعتماديات لتطبيق منفذ.
+- وظائف برمجية مكتملة أو منتج قابل للتشغيل.
+- مجموعة اختبارات آلية لتطبيق.
+- ملفات إصدار أو نشر تم التحقق منه.
 
-- تنظيم المهام والخطط اليومية.
-- تشغيل جلسات تركيز منظمة بأسلوب بومودورو.
-- تتبع العادات والاستمرارية.
-- عرض ملخصات التقدم ومؤشرات الإنتاجية.
-- توفير واجهة واضحة وسهلة الوصول ومناسبة للهواتف.
+وبناءً على ذلك، **لا يوجد تطبيق منفذ أو وظائف مكتملة يمكن الادعاء بوجودها**.
 
-### التوجه التقني
+### الوصف التاريخي للفكرة
 
-- إطار العمل المستهدف: **Flutter / Dart**.
-- لم تُحسم بعد تقنيات التخزين والمزامنة والمصادقة والتحليلات.
-- يجب توثيق الإصدارات والاعتماديات النهائية بالرجوع إلى ملفات المشروع الفعلية بعد بدء التنفيذ.
+كانت الفكرة السابقة تدور حول الإنتاجية الشخصية وجلسات التركيز. يُحتفظ بهذا الوصف كسجل تاريخي فقط، ولا يمثل مواصفات تنفيذ نشطة أو التزاماً بتطوير مستقبلي.
 
-### الحالة الحالية للمستودع
+### سياسة الإغلاق
 
-عند مراجعة الفرع الافتراضي، كان المستودع يحتوي على ملف README فقط. لم يكن يتضمن شيفرة Flutter أو ملف اعتماديات أو اختبارات آلية أو ملفات إصدار أو نشراً تم التحقق منه.
+- لا تبدأ تنفيذ FocusFlow ولا تستكمل تطويره في هذا المستودع.
+- لا تعرضه على أنه تطبيق منشور أو منتج منفذ أو مشروع ضمن معرض الأعمال.
+- لا تختلق صوراً أو مزايا أو اختبارات أو إصدارات أو مؤشرات أداء أو بيانات نشر.
+- يُحتفظ بالمستودع لأغراض التوثيق والتتبع التاريخي فقط.
+- هذا الإغلاق لا يحذف المستودع ولا يؤرشفه ولا يغير صلاحياته أو يحذف فروعه.
 
-لذلك لا يوجد حالياً تطبيق قابل للتثبيت أو التشغيل من هذا المستودع.
+### الترخيص
 
-### الخطوات الهندسية التالية
-
-1. إنشاء بنية مشروع Flutter.
-2. تحديد المتطلبات الأولية ونموذج البيانات.
-3. اختيار آلية التخزين المحلي وتوثيق النسخ الاحتياطي.
-4. تنفيذ ميزة صغيرة متكاملة من الواجهة إلى البيانات.
-5. إضافة الاختبارات وفحوص التكامل المستمر قبل توسيع النطاق.
-
-### المساهمة
-
-ينبغي أن ترتبط المساهمات بمشكلة موثقة أو متطلب متفق عليه. ولا تُضاف خدمات خارجية أو أدوات تحليل أو آليات لجمع البيانات الشخصية دون توضيح الغرض منها وآثارها على الخصوصية.
-
-### موثوقية التوثيق
-
-- يجب الفصل بوضوح بين الخطط والميزات المنفذة.
-- لا تُذكر أرقام الإصدارات أو الاختبارات أو الأداء أو الأمن أو النشر إلا بعد التحقق الفعلي.
-- يمنع رفع كلمات المرور والرموز والمفاتيح الخاصة وبيانات المستخدمين الحقيقية إلى Git.
-- يجب توثيق تصدير البيانات وحذفها والنسخ الاحتياطي قبل استخدام التطبيق مع بيانات حقيقية.
+لم يتم التحقق من وجود ترخيص على مستوى المستودع في هذه المراجعة. لا تفترض وجود حق لإعادة الاستخدام أو التوزيع دون ترخيص صالح أو إذن صريح من صاحب الحقوق.
 
 ---
 
-## License
+## Project & Professional Links
 
-No repository-level license has been confirmed in this documentation review. Check the repository's `LICENSE` file and obtain the rights holder's decision before reusing, modifying, or distributing the project.
+- [M.GH.AL GitHub](https://github.com/mghalaosimi-web)
+- [Official Portfolio](https://mghalaosimi-web.vercel.app)
+- [LinkedIn](https://www.linkedin.com/in/mohammed-alaosimi-038155443/)
+- [ORCID](https://orcid.org/0009-0000-6007-3170)
+- [Credly](https://www.credly.com/users/mohammed-ghaleb-al-aosimi)
+
+<p align="center"><strong>Part of the M.GH.AL Ecosystem — Historical repository record only.</strong></p>
+<p align="center">جزء من منظومة M.GH.AL — سجل تاريخي لفكرة مغلقة فقط.</p>
