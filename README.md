@@ -1,111 +1,80 @@
-<p align="center">
-  <img src="https://img.shields.io/badge/status-CANCELLED%20IDEA%20%E2%80%94%20NOT%20IMPLEMENTED-8B1E1E?style=for-the-badge" alt="Cancelled idea — not implemented"/>
-</p>
-
-[العربية](#العربية) · [English](#english)
-
 # FocusFlow
 
-> **Repository status: CANCELLED IDEA — NOT IMPLEMENTED.**  
-> **حالة المستودع: فكرة ملغاة — لم تدخل مرحلة التنفيذ.**
+**A future productivity and focus-management application within the M.GH.AL Technology Ecosystem.**
+
+**Planned implementation start: September 13, 2027.**
+
+[العربية](#العربية) · [English](#english)
 
 ---
 
 ## English
 
-### Project closure notice
+### Project vision
 
-FocusFlow was an early product idea for a productivity and focus-management application. The owner has decided to close the idea. It is no longer an active project, planned product, or item in the M.GH.AL product roadmap.
+FocusFlow is a productivity application concept I have included in my future development roadmap. I plan to shape it around a focused workspace for:
 
-### Verified repository contents
+- Task planning and prioritization.
+- Pomodoro focus sessions.
+- Habit tracking and daily routines.
+- Daily and weekly productivity insights.
+- A simple experience designed for students and individuals.
 
-At the time of review, the default branch contains this README only. The repository does not contain:
-- An application source tree.
-- A Flutter/Dart project manifest.
-- A dependency lockfile for an application.
-- An implemented feature or runnable product.
-- An automated application test suite.
-- A release artifact or verified deployment.
+### Planned timeline
 
-Therefore, **no implemented application or completed functionality is claimed**.
+The planned start of implementation is **September 13, 2027**. This is a roadmap date, not a claim that development has started or that a release date has been guaranteed.
 
-### Historical concept
+### Current repository state
 
-The earlier idea concerned personal productivity and focused work. This description is retained only as historical context. It is not an active feature specification or a commitment to future implementation.
+The repository currently contains this project brief. Application source code, Flutter project files, implemented features, automated application tests and release artifacts have not yet been added. The project is therefore presented as a future concept, not as a working application.
 
-### Closure policy
+### Technology direction
 
-- Do not start or continue implementation under this repository.
-- Do not present FocusFlow as a shipped application, product, or portfolio project.
-- Do not invent screenshots, features, tests, versions, performance claims, or deployment records.
-- The repository is intentionally retained for historical traceability.
-- This closure does not delete the repository, archive it, change permissions, or remove branches.
+Flutter and Dart are the current technology direction under consideration. The final architecture and implementation choices will be established during the planned development phase.
 
-### License
+### Project identity
 
-No repository-level license was confirmed during this review. Do not assume reuse or redistribution rights without a valid license or explicit permission from the rights holder.
+- Product: FocusFlow
+- Ecosystem: M.GH.AL Technology Ecosystem
+- Project owner: Mohammed Ghaleb Alaosimi
+- Planned implementation start: September 13, 2027
+- Repository: https://github.com/mghalaosimi-web/focusflow
 
 ---
 
 ## العربية
 
-### إشعار إغلاق الفكرة
+### رؤية المشروع
 
-كان **FocusFlow** فكرة أولية لتطبيق إنتاجية وإدارة التركيز. قرر صاحب الفكرة إغلاقها، ولم تعد ضمن المشاريع النشطة أو المنتجات المخطط لها أو خارطة منتجات منظومة M.GH.AL.
+FocusFlow فكرة تطبيق إنتاجية أدرجتها ضمن خارطة مشاريعي المستقبلية. أخطط لتطويره ليكون مساحة موحدة تساعد الطلاب والأفراد على تنظيم أعمالهم وتركيزهم، وتشمل رؤيته:
 
-### المحتوى الفعلي للمستودع
+- تخطيط المهام وترتيب الأولويات.
+- جلسات التركيز باستخدام Pomodoro.
+- تتبع العادات والروتين اليومي.
+- مؤشرات ومراجعات للإنتاجية اليومية والأسبوعية.
+- تجربة بسيطة تساعد على تنظيم الوقت والعمل.
 
-عند المراجعة، كان الفرع الافتراضي يحتوي على ملف README فقط. ولا يحتوي المستودع على:
-- مجلد شيفرة تطبيق.
-- ملف مشروع Flutter أو Dart.
-- ملف اعتماديات أو قفل اعتماديات لتطبيق منفذ.
-- وظائف برمجية مكتملة أو منتج قابل للتشغيل.
-- مجموعة اختبارات آلية لتطبيق.
-- ملفات إصدار أو نشر تم التحقق منه.
+### الجدول الزمني المخطط
 
-وبناءً على ذلك، **لا يوجد تطبيق منفذ أو وظائف مكتملة يمكن الادعاء بوجودها**.
+حددت **13 سبتمبر 2027** موعداً مخططاً لبدء التنفيذ. هذا التاريخ جزء من خارطة المشروع، ولا يعني أن التطوير قد بدأ أو أن موعد الإصدار مضمون.
 
-### الوصف التاريخي للفكرة
+### الحالة الحالية للمستودع
 
-كانت الفكرة السابقة تدور حول الإنتاجية الشخصية وجلسات التركيز. يُحتفظ بهذا الوصف كسجل تاريخي فقط، ولا يمثل مواصفات تنفيذ نشطة أو التزاماً بتطوير مستقبلي.
+يحتوي المستودع حالياً على وثيقة تعريف المشروع. لم تُضف بعد شيفرة التطبيق أو ملفات مشروع Flutter أو وظائف منفذة أو اختبارات تطبيق آلية أو ملفات إصدار. لذلك أقدّم FocusFlow بوصفه فكرة مستقبلية، لا تطبيقاً جاهزاً أو قيد التشغيل.
 
-### سياسة الإغلاق
+### التوجه التقني
 
-- لا تبدأ تنفيذ FocusFlow ولا تستكمل تطويره في هذا المستودع.
-- لا تعرضه على أنه تطبيق منشور أو منتج منفذ أو مشروع ضمن معرض الأعمال.
-- لا تختلق صوراً أو مزايا أو اختبارات أو إصدارات أو مؤشرات أداء أو بيانات نشر.
-- يُحتفظ بالمستودع لأغراض التوثيق والتتبع التاريخي فقط.
-- هذا الإغلاق لا يحذف المستودع ولا يؤرشفه ولا يغير صلاحياته أو يحذف فروعه.
+Flutter وDart هما التوجهان التقنيان الأوليان قيد الدراسة، وسيتم اعتماد المعمارية والاختيارات النهائية خلال مرحلة التنفيذ المخطط لها.
 
-### الترخيص
+### هوية المشروع
 
-لم يتم التحقق من وجود ترخيص على مستوى المستودع في هذه المراجعة. لا تفترض وجود حق لإعادة الاستخدام أو التوزيع دون ترخيص صالح أو إذن صريح من صاحب الحقوق.
+- اسم المشروع: FocusFlow
+- الانتماء: منظومة M.GH.AL التقنية
+- صاحب المشروع: محمد غالب العصيمي
+- موعد بدء التنفيذ المخطط: 13 سبتمبر 2027
+- المستودع: https://github.com/mghalaosimi-web/focusflow
 
 ---
-
----
-
-## M.GH.AL Technology Ecosystem | منظومة M.GH.AL التقنية
 
 **Part of the M.GH.AL Technology Ecosystem**  
-**Developed and maintained by Mohammed Ghaleb Alaosimi (M.GH.AL).**
-
-Historical repository record — not an active or implemented product.
-
-> **Repository classification:** CANCELLED IDEA — NOT IMPLEMENTED. This is retained solely as a historical record; it is not an active product, implemented application, or current roadmap commitment. Its presence in the M.GH.AL ecosystem index does not change that status.
-
-### Official Developer & Contact Links | الروابط الرسمية للمطور
-
-- **Official Portfolio:** https://mghalaosimi-web.vercel.app
-- **GitHub:** https://github.com/mghalaosimi-web
-- **LinkedIn:** https://www.linkedin.com/in/mohammed-alaosimi-038155443/
-- **ORCID:** https://orcid.org/0009-0000-6007-3170
-- **Credly:** https://www.credly.com/users/mohammed-ghaleb-al-aosimi
-- **Instagram:** https://www.instagram.com/q_v94/
-- **TikTok:** https://www.tiktok.com/@m.gh.al.2006
-
----
-
-<p align="center"><strong>Part of the M.GH.AL Technology Ecosystem</strong></p>
-<p align="center">Developed and maintained by <strong>Mohammed Ghaleb Alaosimi</strong>.</p>
-<p align="center">جزء من منظومة M.GH.AL التقنية — تطوير وصيانة محمد غالب العصيمي.</p>
+**Developed and maintained by Mohammed Ghaleb Alaosimi.**
